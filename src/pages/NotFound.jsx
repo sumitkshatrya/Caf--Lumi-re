@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom'
+export default function NotFound() { return <section className="grid min-h-[60vh] place-content-center px-5 text-center"><p className="font-semibold uppercase tracking-widest text-[#6b4423]">404 · Page not found</p><h1 className="mt-3 font-serif text-5xl font-bold">Looks like this page wandered off.</h1><Link className="mt-6 font-semibold text-[#6b4423] underline" to="/">Back to the café</Link></section> }

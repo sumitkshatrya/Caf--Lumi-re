@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Café Lumière coffee cup">
+  <rect width="64" height="64" rx="16" fill="#3e2723" />
+  <path d="M16 27h29v13a11 11 0 0 1-11 11h-7a11 11 0 0 1-11-11V27Z" fill="#fff8e7" />
+  <path d="M45 31h3a6 6 0 0 1 0 12h-5" fill="none" stroke="#fff8e7" stroke-linecap="round" stroke-width="4" />
+  <path d="M13 54h39" stroke="#f3d7a6" stroke-linecap="round" stroke-width="4" />
+  <path d="M24 22c-3-4 3-5 0-9m10 9c-3-4 3-5 0-9" fill="none" stroke="#f3d7a6" stroke-linecap="round" stroke-width="3" />
+</svg>
